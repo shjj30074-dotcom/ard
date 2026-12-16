@@ -57,3 +57,7 @@ See [`PROJECT_STATUS.md`](PROJECT_STATUS.md) for verified evidence and the engin
 ## Preservation and validation
 
 The archive copies files without editing the original electrical design. Every copied file was SHA-256 checked against its source. `.gitattributes` disables line-ending rewriting so the archived source bytes and manifest hashes remain intact in Git. KiCad local preferences, locks, caches, empty local-history scaffolding, and regenerable build outputs were excluded; meaningful timestamped source backups and design/test outputs were retained. Existing repository content and commit history were left intact.
+
+## Curated final projects and backups
+
+The latest available Stage 4 integration snapshot, Stage 2/Stage 3 previous projects, named backups, and required project libraries are also grouped under [`Final_Projects/Arduino328P_CH340C`](Final_Projects/Arduino328P_CH340C). “Final” identifies the newest recoverable integration snapshot only; it is **not** an electrical sign-off or manufacturing release. See the [selection and validation notes](Final_Projects/Arduino328P_CH340C/Documentation/PROJECT_SELECTION.md) and its SHA-256 [file manifest](Final_Projects/Arduino328P_CH340C/Documentation/MANIFEST.csv).

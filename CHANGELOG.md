@@ -31,3 +31,9 @@ This is a recovery/archive chronology, not a claim that the listed stages passed
 - Relevant Desktop, OneDrive Desktop, and project-specific Downloads locations were inventoried. Earlier backups, alternate recovery workspaces, exports, reports, simulation artifacts, firmware, and custom symbols were retained in named folders.
 - The Stage 4 sibling-relative Stage 3 file reference was preserved in the archive directory structure; KiCad 10.0.9 netlist export then succeeded.
 - Every copied file was SHA-256 checked against its source. No original electrical-design file was modified. Generated repository documentation describes evidence and remaining work without treating copied exports as electrical sign-off.
+
+## 2026-12-16 — Curated KiCad project and backup set
+
+- Added a purpose-organized package containing the latest available Stage 4 integration snapshot, the recovered Stage 2 and standalone Stage 3 projects, ten named stage/history snapshots, and nine Stage 4 schematic safety copies.
+- Preserved the Stage 4 relative sheet and custom-symbol library references. Stage 4 remains blocked and not manufacturing-ready; the only PCB in the curated backups is a 79-byte header-only shell.
+- Added source-path/SHA-256 manifest rows for every package file. Project and backup bytes were verified against their local sources; no circuit design content was edited.
