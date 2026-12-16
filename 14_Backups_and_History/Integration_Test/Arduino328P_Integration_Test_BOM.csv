@@ -1,0 +1,5 @@
+"Refs","Value","Footprint","Qty","DNP"
+"C1","100nF DTR test","Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm","1",""
+"J1","USB-C USB2.0","Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12","1",""
+"U1","ATmega328P-PU","Package_DIP:DIP-28_W7.62mm","1",""
+"U2","CH340C","Package_SO:SOIC-16_3.9x9.9mm_P1.27mm","1",""

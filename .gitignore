@@ -1,0 +1,24 @@
+# KiCad per-user state, locks, and local history
+*.kicad_prl
+*.lck
+**/.history/
+**/fp-info-cache
+**/*-backups/
+**/autosave-*
+
+# Regenerable build output
+**/build/
+
+# Editor and operating-system noise
+*.swp
+*.swo
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local-only configuration and secrets
+.env
+.env.*
+!.env.example
+*.local

@@ -1,0 +1,784 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\Ahmed\\Desktop\\Arduino328P_CH340C_RoundTripTest_20261216\\Arduino328P_CH340C_Clean_ROUNDTRIP.kicad_sch")
+		(date "2026-12-16T02:40:27")
+		(tool "Eeschema 10.0.9")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Arduino328P_CH340C_Clean Stage 2")
+				(company "OpenAI")
+				(rev)
+				(date)
+				(source "Arduino328P_CH340C_Clean_ROUNDTRIP.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "U2")
+			(value "CH340C")
+			(footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Arduino328P_CH340C_Custom")
+				(part "CH340C")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "../../../../Desktop/Arduino328P_CH340C_RoundTripTest_20261216/Arduino328P_CH340C_Clean_ROUNDTRIP.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ace0252b-08a1-4ccf-a5f0-8a0062f3f4cc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Arduino328P_CH340C_Custom")
+			(part "CH340C")
+			(docs "https://www.wch-ic.com/downloads/CH340DS1_PDF.html")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "CH340C")
+				(field
+					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://www.wch-ic.com/downloads/CH340DS1_PDF.html")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "TXD")
+					(type "output")
+				)
+				(pin
+					(num "3")
+					(name "RXD")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "V3")
+					(type "power_out")
+				)
+				(pin
+					(num "5")
+					(name "UD+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "UD-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "8")
+					(name "OUT#")
+					(type "output")
+				)
+				(pin
+					(num "9")
+					(name "CTS#")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "DSR#")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "RI#")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "DCD#")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "DTR#")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "RTS#")
+					(type "output")
+				)
+				(pin
+					(num "15")
+					(name "R232")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries)
+	(nets
+		(net
+			(code "1")
+			(name "/+5V")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "VCC_16")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "4")
+			(name "/UART_RX_NET")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "TXD_2")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "5")
+			(name "/UART_TX_NET")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "RXD_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "6")
+			(name "/USB_D+")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "UD+_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "/USB_D-")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "UD-_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(C1-Pad??)")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(C2-Pad??)")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "10")
+			(name "Net-(C3-Pad??)")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "11")
+			(name "Net-(F1-Pad??)")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "12")
+			(name "Net-(J1-Pad??)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "A12")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "A4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "A6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "A7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "A8")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "B1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "B12")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "B4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "B7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "B8")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "SH")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(R1-Pad??)")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(R2-Pad??)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(R3-Pad??)")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(SW1-Pad??)")
+			(class "Default")
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(U1-Pad??)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "18")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "19")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "20")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "21")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "22")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "23")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "24")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "25")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "26")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "27")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "28")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "18")
+			(name "unconnected-(U2-CTS#-Pad9)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "CTS#_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "19")
+			(name "unconnected-(U2-DCD#-Pad12)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "DCD#_12")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "20")
+			(name "unconnected-(U2-DSR#-Pad10)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "DSR#_10")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "21")
+			(name "unconnected-(U2-DTR#-Pad13)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "DTR#_13")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "22")
+			(name "unconnected-(U2-NC-Pad7)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "NC_7")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "23")
+			(name "unconnected-(U2-OUT#-Pad8)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "OUT#_8")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "24")
+			(name "unconnected-(U2-R232-Pad15)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "R232_15")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "25")
+			(name "unconnected-(U2-RI#-Pad11)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "RI#_11")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "26")
+			(name "unconnected-(U2-RTS#-Pad14)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "RTS#_14")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "27")
+			(name "unconnected-(U2-V3-Pad4)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "V3_4")
+				(pintype "power_out")
+			)
+		)
+	)
+)

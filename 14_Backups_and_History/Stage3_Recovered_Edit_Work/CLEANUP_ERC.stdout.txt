@@ -1,0 +1,2 @@
+Found 37 violations
+Saved ERC Report to C:/Users/Ahmed/Desktop/Arduino328P_CH340C_Clean/Arduino328P_CH340C_Clean_CLEANUP_ERC.rpt

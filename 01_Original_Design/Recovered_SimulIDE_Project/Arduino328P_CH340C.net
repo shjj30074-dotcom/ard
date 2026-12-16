@@ -1,0 +1,62 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\Ahmed\\Downloads\\KiCad-Arduino-Boards-main\\KiCad-Arduino-Boards-main\\KiCad Projects\\A Uno\\Arduino Uno - Codex Working Copy\\SimulIDE\\Arduino328P_CH340C\\Arduino328P_CH340C.sch")
+		(date "2026-12-15T22:11:20")
+		(tool "Eeschema 10.0.9")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Arduino328P_CH340C")
+				(company)
+				(rev)
+				(date)
+				(source "Arduino328P_CH340C.sch")
+				(comment
+					(number "1")
+					(value "USB-C 5V Arduino-compatible ATmega328P / CH340C")
+				)
+				(comment
+					(number "2")
+					(value "Legacy import source; native KiCad conversion and ERC required")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components)
+	(groups)
+	(variants)
+	(libparts)
+	(libraries)
+	(nets)
+)

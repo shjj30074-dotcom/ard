@@ -1,0 +1,2 @@
+Found 40 violations
+Saved ERC Report to C:/Users/Ahmed/OneDrive/Desktop/Arduino328P_CH340C_Stage4_Integration_Work/LATEST_USB_READONLY_ERC.rpt

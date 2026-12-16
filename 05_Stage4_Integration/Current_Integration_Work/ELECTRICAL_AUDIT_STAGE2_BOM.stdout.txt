@@ -1,0 +1,1 @@
+Wrote bill of materials to 'C:/Users/Ahmed/OneDrive/Desktop/Arduino328P_CH340C_Stage4_Integration_Work/ELECTRICAL_AUDIT_STAGE2_BOM.csv'.

@@ -1,0 +1,12 @@
+Command attempted:
+arduino-cli compile --fqbn arduino:avr:uno --build-property build.f_cpu=16000000L --output-dir build Arduino328P_CH340C
+
+Result:
+FAILED TO START
+PowerShell reported: arduino-cli is not recognized as a name of a cmdlet, function, script file, or executable program.
+
+Search results:
+- arduino-cli.exe: not found on PATH or in the searched existing workspace/system locations.
+- avr-gcc.exe: not found in the recovered Arduino15 tool directory; the historical compile_commands.json references Arduino AVR core 1.8.8 and avr-gcc 7.3.0, but the executable is absent.
+- avrdude.exe: not found.
+- Arduino AVR core directory: C:\Users\Ahmed\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8 exists.

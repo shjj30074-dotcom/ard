@@ -1,0 +1,16 @@
+Reference,Description,Package,Quantity,Notes
+J1,USB-C USB2 receptacle,USB-C mid-mount or through-hole USB2,1,Choose footprint after mechanical review
+F1,500mA resettable fuse,1206 or 1812 SMD PTC,1,Hold/current rating must be checked
+U1,CH340C USB-UART,SOP-16 3.9mm,1,Use WCH-approved source
+U2,ATmega328P-PU,DIP-28,1,Breadboard MCU; bootloader not assumed
+Y1,16MHz crystal,HC49 or compact through-hole,1,Load capacitance must match capacitors
+C1-C2,Crystal load capacitor,22pF,2,Effective value depends on crystal/load
+C3-C5,Decoupling/auto-reset capacitor,100nF,3,C3 V3; C4 VCC; C5 DTR reset
+C6,5V bulk capacitor,10uF,1,Voltage rating >=10V
+R1,RESET pull-up,10k,1
+R2,D13 LED resistor,1k,1
+R3-R4,USB-C CC pulldowns,5.1k,2
+D1,D13 indicator LED,Through-hole or 0603/0805,1
+J2,6-pin ISP header,2x3 2.54mm,1
+J3-J4,GPIO headers,1xN 2.54mm,2,Expose all unused GPIOs
+ADAPTER,SOP-16-to-DIP adapter,150mil SOP-16 to DIP,1,Recommended for breadboard CH340C assembly
